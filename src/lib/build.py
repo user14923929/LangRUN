@@ -23,7 +23,7 @@ def build(master: Misc):
         path = filedialog.askopenfilename(
             initialdir=f"/home/{getuser()}/",
             title="Select file",
-            filetypes=[("Python files", "*.py"), ("JavaScript files", "*.js"), ("Java files", "*.java"), ("C files", "*.c")]
+            filetypes=[("Python files", "*.py"), ("JavaScript files", "*.js"), ("Java files", "*.java"), ("C files", "*.c"), ("C++", "*.cpp")]
         )
         if path:
             inputFile.delete(0, END)
@@ -39,6 +39,8 @@ def build(master: Misc):
             run(LANGS.JAVA, filename)
         elif filename.lower().endswith(".c"):
             run(LANGS.C, filename)
+        elif filename.lower().endswith(".cpp"):
+            run(LANGS.CPP, filename)
         else:
             print("Unknown file type:", filename)
 

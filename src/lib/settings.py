@@ -8,7 +8,7 @@
 from enum import Enum
 
 RESIZABLE = False
-VERSION = 1.0
+VERSION = 1.1
 NAME_APP = f"LangRUN v{VERSION}"
 
 class SIZE_WINDOW:
@@ -20,3 +20,4 @@ class LANGS(Enum):
     JAVASCRIPT = 1
     JAVA = 2
     C = 3
+    CPP = 4

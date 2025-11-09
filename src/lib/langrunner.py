@@ -18,3 +18,5 @@ def run(language: LANGS, file: str):
         system(f"sudo javac -d /mnt {file} && sudo java -cp /mnt {cls} && sudo rm -f /mnt/{cls}.class")
     elif language == LANGS.C:
         system(f"cd /mnt && sudo gcc -o runnable {file} && ./runnable && sudo rm -rf runnable")
+    elif language == LANGS.CPP:
+        system(f"cd /mnt && sudo g++ -o runnable {file} && ./runnable && sudo rm -rf runnable")
